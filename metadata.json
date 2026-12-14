@@ -1,0 +1,6 @@
+{
+  "name": "AEC Semester Results",
+  "description": "Look up semester examination grades, credits, and SGPA by roll number on mobile and laptop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
